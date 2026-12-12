@@ -4,7 +4,7 @@
 #   Author: ptpt52
 #=================================================
 
-name: Build Jobs 26.10_b202612011010
+name: Build Jobs 26.10_b202612121316
 
 on:
   push:
@@ -31,7 +31,7 @@ jobs:
     - name: Create or update Release
       env:
         GH_TOKEN: ${{ secrets.WORKFLOW_TOKEN }}
-        EXPECTED_TAG: v26.10_b202612011010
+        EXPECTED_TAG: v26.10_b202612121316
       run: |
         if [ "$GITHUB_REF_NAME" != "$EXPECTED_TAG" ]; then
           echo "Release tag mismatch: expected $EXPECTED_TAG, got $GITHUB_REF_NAME" >&2
@@ -1721,6 +1721,7 @@ jobs:
           /mnt/work/x-wrt/x-wrt-ramips-mt7621-jcg_y2.zip
           /mnt/work/x-wrt/x-wrt-ramips-mt7621-jdcloud_re-cp-02.zip
           /mnt/work/x-wrt/x-wrt-ramips-mt7621-jdcloud_re-sp-01b.zip
+          /mnt/work/x-wrt/x-wrt-ramips-mt7621-tenbay_t-mb5eu-v01.zip
           /mnt/work/x-wrt/x-wrt-ramips-mt7621-lenovo_newifi-d1.zip
           /mnt/work/x-wrt/x-wrt-ramips-mt7621-netgear_r6220.zip
           /mnt/work/x-wrt/x-wrt-ramips-mt7621-netgear_r6260.zip
@@ -1737,7 +1738,6 @@ jobs:
           /mnt/work/x-wrt/x-wrt-ramips-mt7621-ruijie_rg-ew1200g-pro-v1.1.zip
           /mnt/work/x-wrt/x-wrt-ramips-mt7621-ruijie_rg-ew1800gx.zip
           /mnt/work/x-wrt/x-wrt-ramips-mt7621-sim_simax1800t.zip
-          /mnt/work/x-wrt/x-wrt-ramips-mt7621-tenbay_t-mb5eu-v01.zip
           /mnt/work/x-wrt/x-wrt-ramips-mt7621-totolink_a7000r.zip
           /mnt/work/x-wrt/x-wrt-ramips-mt7621-totolink_x5000r.zip
           /mnt/work/x-wrt/x-wrt-ramips-mt7621-ubnt_edgerouter-x-sfp.zip
